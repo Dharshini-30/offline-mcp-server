@@ -1,0 +1,8 @@
+chat-ui/
+dist/
+electron-data/
+workspace/
+node_modules/
+.gitignore
+*.blockmap
+*.exe

@@ -1,0 +1,33 @@
+{
+  "name": "offline-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server with 40 filesystem, shell, git, search and memory tools — works offline with any MCP-compatible editor or AI client",
+  "main": "server.js",
+  "bin": {
+    "offline-mcp": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "filesystem",
+    "ai-tools",
+    "claude",
+    "vscode",
+    "cursor",
+    "offline",
+    "llm-tools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "zod": "^3.23.8"
+  }
+}
